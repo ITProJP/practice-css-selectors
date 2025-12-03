@@ -1,0 +1,31 @@
+﻿body {
+	background-color: black;
+}
+
+h1,
+h2 {
+	color: blueviolet;
+}
+
+.box > p {
+	color: red;
+	font-size: 1.5rem;
+}
+
+.box li {
+	color: green;
+	font-size: 1.5rem;
+}
+
+li.done {
+	color: yellow;
+}
+
+ul p.done {
+  color: purple;
+  font-size: 1.5rem;
+}
+
+.box > p {
+  color: firebrick;
+}
